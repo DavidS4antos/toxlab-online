@@ -1,0 +1,5 @@
+TOX-LAB ONLINE
+Servidor Node.js 18+ sin dependencias. Ejecuta npm start, abre http://localhost:3000.
+Para compartir por internet, despliega esta carpeta en un alojamiento Node.js (por ejemplo Render o Railway), con comando npm start y variable PORT asignada por el proveedor. Netlify Drop por sí solo no ejecuta este servidor.
+Crea sala, copia enlace, comparte, espera a que entren y pulsa iniciar. Las salas y puntuaciones se guardan en memoria y se pierden si el servidor reinicia. Hasta 25 participantes por sala (incluido el anfitrión); una sola instancia del servidor. Las salas caducan a las 12 horas. No introducir datos personales sensibles.
+Modos individuales originales incluidos. En multijugador, preguntas sincronizadas, revisión automática de 5 s, guardia y duelo sin límite de respuesta (anfitrión puede cerrar pregunta), equipos automáticos alternos, habilidades de ataque en relámpago tras 4 y 8. Interferencias de 3 segundos o cambio de pregunta equivalente; no se acumulan. La eficacia de las habilidades puede variar por jugador.
